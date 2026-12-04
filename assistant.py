@@ -14,15 +14,17 @@ Usage:
   python assistant.py "Which sound vendor did we use in Jaipur?"
   python assistant.py --tests                 # runs the 6 assessment questions
   python assistant.py --pitch "client brief"  # stretch goal: pitch outline from past work
+  python assistant.py --cli --tests           # same, but through the Claude Code CLI (no API key)
 """
 
 import json
 import math
+import os
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
-
-import anthropic
 
 DATA_DIR = Path(__file__).parent / "data"
 MODEL = "claude-opus-5-5"
@@ -148,7 +150,35 @@ def format_excerpts(results):
     )
 
 
+def call_claude_cli(system, user_text, schema=None, effort="medium"):
+    """Same call through the Claude Code CLI, using the logged-in Claude account (no API key).
+    Tools, MCP servers, skills and user settings are switched off, so the model only sees
+    the excerpts we send, exactly like the API path."""
+    exe = shutil.which("claude")
+    if not exe:
+        raise RuntimeError("Claude Code CLI not found. Install it or run without --cli.")
+    cmd = [exe, "-p", "--model", MODEL, "--effort", effort, "--system-prompt", system,
+           "--tools", "", "--strict-mcp-config", "--disable-slash-commands",
+           "--setting-sources", "", "--no-session-persistence", "--output-format", "json"]
+    if schema:
+        cmd += ["--json-schema", json.dumps(schema)]
+    env = {k: v for k, v in os.environ.items() if k != "ANTHROPIC_API_KEY"}  # use the login
+    proc = subprocess.run(cmd, input=user_text, capture_output=True, text=True,
+                          encoding="utf-8", env=env, timeout=600)
+    lines = [l for l in proc.stdout.splitlines() if l.strip().startswith("{")]
+    if not lines:
+        raise RuntimeError(f"Claude CLI gave no answer: {proc.stderr.strip()[:300]}")
+    out = json.loads(lines[-1])
+    if out.get("is_error"):
+        raise RuntimeError(f"Claude CLI error: {out.get('result')}")
+    if schema:
+        return json.dumps(out["structured_output"])
+    return out["result"]
+
+
 def call_claude(client, system, user_text, schema=None, effort="medium"):
+    if client is None:  # --cli mode
+        return call_claude_cli(system, user_text, schema, effort)
     params = dict(
         model=MODEL,
         max_tokens=16000,
@@ -251,10 +281,16 @@ def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # so the ₹ sign prints on Windows
     args = sys.argv[1:]
+    use_cli = "--cli" in args
+    args = [a for a in args if a != "--cli"]
     if not args:
         print(__doc__)
         return
-    client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
+    if use_cli:
+        client = None  # call_claude() will go through the Claude Code CLI
+    else:
+        import anthropic
+        client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
     docs = load_documents()
     chunks = build_index(docs)
 

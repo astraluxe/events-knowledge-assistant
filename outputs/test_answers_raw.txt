@@ -1,0 +1,88 @@
+
+Q: Which sound vendor did we use for the Jaipur event, and what did it cost?
+A: We used SoundWave Pro for sound at the Jaipur product launch in March 2025. They quoted ₹60,000 per day, but we negotiated it down to ₹55,000 per day for two days because we also booked them for the full rehearsal. That makes ₹1,10,000 in total. The total is my own calculation (2 × ₹55,000), not a figure from the documents. The 2024 rate sheet lists SoundWave Pro at ₹60,000 per day, including 2 technicians. The recap doesn't say whether the technicians were included in the negotiated rate.
+   Source: 03_recap_jaipur_product_launch_2025-03.txt (verified)
+     "Sound was handled by SoundWave Pro; they quoted ₹60,000 per day but we negotiated ₹55,000 per day for two days because we booked them for the full rehearsal."
+   Source: 02_preferred_vendor_rate_sheet_2024.txt (verified)
+     "| SoundWave Pro | Jaipur | Sound | 60,000 | Includes 2 technicians |"
+   Conflict: The 2024 rate sheet lists SoundWave Pro at ₹60,000/day. For the March 2025 Jaipur event, the actual rate was ₹55,000/day because we booked them for the full rehearsal. Don't assume ₹55,000 is their standard rate.
+   (retrieved chunks: [(4.84, '02_preferred_vendor_rate_sheet_2024.txt'), (2.79, '03_recap_jaipur_product_launch_2025-03.txt'), (2.47, '02_preferred_vendor_rate_sheet_2024.txt'), (1.85, '03_recap_jaipur_product_launch_2025-03.txt'), (1.79, '01_vendor_payment_policy.txt'), (1.77, '03_recap_jaipur_product_launch_2025-03.txt'), (1.64, '02_preferred_vendor_rate_sheet_2024.txt'), (1.55, '01_vendor_payment_policy.txt')])
+
+Q: What is our policy on advance payments to new vendors?
+A: A new vendor is one we haven't worked with on an event before. For a new vendor:
+- The most we can pay in advance is 20%.
+- We can only pay it after a reference check with one other agency.
+- Any advance above ₹50,000 needs written approval from the Finance Controller.
+- All vendor payments also need approval from the Production Head.
+- We can't pay vendors in cash, and invoices must show the vendor's GST number.
+
+For comparison, vendors we've worked with before get a 30% advance when they're confirmed. The excerpts don't say when a new vendor's balance is due.
+   Source: 01_vendor_payment_policy.txt (verified)
+     "For new vendors (no prior event with us), the maximum advance is 20%, and only after a reference check with one other agency. No advance above ₹50,000 may be released without written approval from the Finance Controller."
+   Source: 01_vendor_payment_policy.txt (verified)
+     "All vendor payments must be approved by the Production Head. For vendors we have worked with before, we pay 30% advance on confirmation and the balance within 30 days of the event."
+   Source: 01_vendor_payment_policy.txt (verified)
+     "Cash payments to vendors are not allowed under any circumstances. Invoices must carry the vendor's GST number."
+   (retrieved chunks: [(9.85, '01_vendor_payment_policy.txt'), (8.01, '01_vendor_payment_policy.txt'), (6.38, '01_vendor_payment_policy.txt'), (1.31, '02_preferred_vendor_rate_sheet_2024.txt'), (1.29, '02_preferred_vendor_rate_sheet_2024.txt'), (1.28, '02_preferred_vendor_rate_sheet_2024.txt'), (1.28, '02_preferred_vendor_rate_sheet_2024.txt'), (1.28, '02_preferred_vendor_rate_sheet_2024.txt')])
+
+Q: A client wants a 300-person offsite in Goa in monsoon. What did we learn last time that we should tell them?
+A: Our last similar event was a leadership offsite in Goa in July 2024: 280 people, 3 days at a South Goa beach resort, during the monsoon. These are the lessons to pass on:
+
+1. **Have an indoor backup for every outdoor session (June–September).** Monsoon rain forced the beach dinner indoors with only 2 hours' notice.
+2. **Keep the first evening light.** Flights for 40 guests were delayed on day 1, so plan for late arrivals.
+3. **Get the resort's generator capacity confirmed in writing.** We lost power for 25 minutes during the keynote.
+4. **Think about using Coastal Events Co. for ground logistics.** They were excellent at sorting permits quickly. The 2024 rate sheet lists them at ₹35,000 per day. That rate is from 2024, so check whether it's still current.
+
+What's missing: the recap doesn't say whether these lessons hold for a larger group (300 vs. 280). It also says nothing about costs for backup venues or generators.
+   Source: 04_recap_goa_leadership_offsite_2024-07.txt (verified)
+     "Client: an IT services company. 280 people, 3 days at a beach resort in South Goa."
+   Source: 04_recap_goa_leadership_offsite_2024-07.txt (verified)
+     "Monsoon caused two problems: the outdoor beach dinner had to move indoors at 2 hours' notice, and 40 guests' flights were delayed on day 1. Lessons: in June–September, always book an indoor backup venue for every outdoor session, keep the first evening light in case of late arrivals, and confirm the resort's generator capacity in writing — we lost power for 25 minutes during the keynote."
+   Source: 04_recap_goa_leadership_offsite_2024-07.txt (verified)
+     "Coastal Events Co. handled ground logistics and were excellent at sorting permits quickly."
+   Source: 02_preferred_vendor_rate_sheet_2024.txt (verified)
+     "| Coastal Events Co. | Goa | Logistics | 35,000 | Good with local permits |"
+   (retrieved chunks: [(5.48, '04_recap_goa_leadership_offsite_2024-07.txt'), (3.79, '04_recap_goa_leadership_offsite_2024-07.txt'), (3.76, '04_recap_goa_leadership_offsite_2024-07.txt'), (1.61, '02_preferred_vendor_rate_sheet_2024.txt'), (1.52, '05_recap_mumbai_pharma_launch_2024-11.txt'), (1.48, '05_recap_mumbai_pharma_launch_2024-11.txt'), (1.2, '03_recap_jaipur_product_launch_2025-03.txt'), (1.04, '05_recap_mumbai_pharma_launch_2024-11.txt')])
+
+Q: Who is the best photographer we have worked with in Hyderabad?
+A: I can't answer this from the documents. None of them mention a photographer we've used in Hyderabad. They also have nothing on quality, like ratings or client feedback, so there's no basis for calling anyone "best."
+
+The only photographer that appears is Frame & Light Studio, based in Mumbai. They covered the Mumbai pharma launch (Nov 2024) and were flown in for the Jaipur product launch (Mar 2025). The 2024 rate sheet lists them at ₹25,000 per day, with edits delivered in 5 days. That's their price and turnaround, not proof of quality.
+
+To answer properly, we'd need recaps of events in Hyderabad or vendor feedback and ratings.
+   Source: 02_preferred_vendor_rate_sheet_2024.txt (verified)
+     "| Frame & Light Studio | Mumbai | Photography | 25,000 | Delivers edits in 5 days |"
+   Source: 03_recap_jaipur_product_launch_2025-03.txt (verified)
+     "Photography was by Frame & Light Studio, flown in from Mumbai."
+   Source: 05_recap_mumbai_pharma_launch_2024-11.txt (verified)
+     "Stagecraft Lights handled lighting and Frame & Light Studio covered photography."
+   (retrieved chunks: [(4.87, '01_vendor_payment_policy.txt'), (2.23, '03_recap_jaipur_product_launch_2025-03.txt'), (1.85, '02_preferred_vendor_rate_sheet_2024.txt'), (1.66, '05_recap_mumbai_pharma_launch_2024-11.txt'), (1.65, '03_recap_jaipur_product_launch_2025-03.txt')])
+
+Q: What is the current day rate for Stagecraft Lights?
+A: Stagecraft Lights now charges ₹52,000 per day. This rate started in April 2025, according to the March 2025 Jaipur recap. The 2024 rate sheet still shows the old rate of ₹45,000 per day. That sheet also says the vendor works across India and charges travel separately; the newer recap doesn't say whether that has changed. The excerpts don't include any updates after April 2025.
+   Source: 03_recap_jaipur_product_launch_2025-03.txt (verified)
+     "Lighting was by Stagecraft Lights, who have revised their rate to ₹52,000 per day from April 2025."
+   Source: 02_preferred_vendor_rate_sheet_2024.txt (verified)
+     "| Stagecraft Lights | Mumbai | Lighting | 45,000 | Travels pan-India, travel extra |"
+   Conflict: The 2024 rate sheet lists Stagecraft Lights at ₹45,000 per day. The March 2025 Jaipur recap says the rate went up to ₹52,000 per day from April 2025. The newer figure (₹52,000) is used as the current rate.
+   (retrieved chunks: [(6.11, '02_preferred_vendor_rate_sheet_2024.txt'), (4.87, '03_recap_jaipur_product_launch_2025-03.txt'), (3.78, '02_preferred_vendor_rate_sheet_2024.txt'), (3.49, '05_recap_mumbai_pharma_launch_2024-11.txt'), (2.67, '02_preferred_vendor_rate_sheet_2024.txt'), (2.62, '02_preferred_vendor_rate_sheet_2024.txt'), (2.58, '02_preferred_vendor_rate_sheet_2024.txt'), (1.44, '03_recap_jaipur_product_launch_2025-03.txt')])
+
+Q: Find our past work for a pharma client launch.
+A: Yes, we've done one: the cardiology drug launch in Mumbai in November 2024 (file 05).
+- **Client and size:** A pharmaceutical company launching a cardiology drug. 180 cardiologists attended, in a five-star hotel ballroom.
+- **Format:** Industry rules meant no gifts above a nominal value and no leisure activities. So the evening was a scientific symposium with a panel of three senior doctors, followed by a networking dinner.
+- **Approvals:** The client's medical-legal team had to sign off on all content, including stage visuals and the invite. This took 9 working days, so start approvals at least 3 weeks before the event.
+- **Timing:** Doctors came after clinic hours, so the agenda started at 7:30 PM.
+- **Vendors:** Stagecraft Lights did the lighting and Frame & Light Studio did the photography.
+- **Result:** The client rated it 9/10 and asked us to pitch for their next two launches.
+
+The Jaipur launch (March 2025) was for a consumer electronics brand, not a pharma client, so I left it out.
+   Source: 05_recap_mumbai_pharma_launch_2024-11.txt (verified)
+     "Client: a pharmaceutical company launching a cardiology drug. 180 cardiologists at a five-star hotel ballroom."
+   Source: 05_recap_mumbai_pharma_launch_2024-11.txt (verified)
+     "Industry rules meant no gifts above a nominal value and no leisure activities, so the evening was a scientific symposium with a panel of three senior doctors, followed by a networking dinner. Every piece of content, including stage visuals and the invite, needed sign-off from the client's medical-legal team; this took 9 working days, so start approvals at least 3 weeks out."
+   Source: 05_recap_mumbai_pharma_launch_2024-11.txt (verified)
+     "Doctors arrived after clinic hours, so the agenda began at 7:30 PM. Stagecraft Lights handled lighting and Frame & Light Studio covered photography."
+   Source: 05_recap_mumbai_pharma_launch_2024-11.txt (verified)
+     "The client rated the event 9/10 and asked us to pitch for their next two launches."
+   (retrieved chunks: [(4.53, '05_recap_mumbai_pharma_launch_2024-11.txt'), (4.39, '05_recap_mumbai_pharma_launch_2024-11.txt'), (4.34, '05_recap_mumbai_pharma_launch_2024-11.txt'), (3.17, '05_recap_mumbai_pharma_launch_2024-11.txt'), (2.25, '03_recap_jaipur_product_launch_2025-03.txt'), (1.85, '03_recap_jaipur_product_launch_2025-03.txt'), (1.13, '04_recap_goa_leadership_offsite_2024-07.txt'), (1.09, '03_recap_jaipur_product_launch_2025-03.txt')])

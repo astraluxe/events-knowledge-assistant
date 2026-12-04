@@ -10,6 +10,9 @@ checks that sentence really exists in the file, and says "not in the documents" 
 3. Ask a question: `python assistant.py "What is our policy on advance payments to new vendors?"`
 4. Run the six assessment questions: `python assistant.py --tests`
    (stretch goal: `python assistant.py --pitch "A pharma company is launching a new diabetes drug..."`)
+5. No API key? If you have the Claude Code CLI installed and logged in, add `--cli` to any command
+   (e.g. `python assistant.py --cli --tests`). It sends the same prompt and schema through the CLI,
+   with its tools switched off, and the quote check still runs in this code.
 
 ## How it works
 
