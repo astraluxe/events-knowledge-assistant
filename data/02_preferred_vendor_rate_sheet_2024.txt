@@ -1,0 +1,10 @@
+TITLE: Preferred Vendor Rate Sheet (2024)
+TYPE: rate sheet
+DATE: 2024
+
+| Vendor | City | Category | Day rate (₹) | Notes |
+| Stagecraft Lights | Mumbai | Lighting | 45,000 | Travels pan-India, travel extra |
+| SoundWave Pro | Jaipur | Sound | 60,000 | Includes 2 technicians |
+| Royal Rajputana Tents | Jaipur | Fabrication | 1,20,000 | Minimum 2 days |
+| Coastal Events Co. | Goa | Logistics | 35,000 | Good with local permits |
+| Frame & Light Studio | Mumbai | Photography | 25,000 | Delivers edits in 5 days |
